@@ -1,1 +1,1 @@
-Welcome to the my-blog wiki!
+这是两仪的维基，我会把计算机中专业术语、常用词汇记录下来，做个留存。
